@@ -6,7 +6,7 @@ interface BottomNavProps {
 
 export default function BottomNav({ activeTab }: BottomNavProps) {
   return (
-    <div className="absolute bottom-0 left-0 right-0 bg-white border-t border-gray-200 px-6 py-3 safe-area-bottom">
+    <div className="absolute bottom-0 left-0 right-0 bg-card border-t border-border px-6 py-3 safe-area-bottom">
       <div className="flex items-center justify-around relative">
         <NavItem
           icon={<MapPin className="w-6 h-6" />}
@@ -20,8 +20,8 @@ export default function BottomNav({ activeTab }: BottomNavProps) {
         />
 
         <div className="relative -mt-8">
-          <button className="w-16 h-16 bg-gradient-to-br from-yellow-400 to-yellow-500 rounded-full shadow-xl flex items-center justify-center hover:shadow-2xl transition-all transform hover:scale-110 active:scale-95">
-            <Plus className="w-8 h-8 text-white stroke-[3]" />
+          <button className="w-16 h-16 bg-gradient-to-br from-vlt-primary to-vlt-primary-dark rounded-full shadow-xl flex items-center justify-center hover:shadow-2xl transition-all transform hover:scale-110 active:scale-95">
+            <Plus className="w-8 h-8 text-vlt-text-inverse stroke-[3]" />
           </button>
         </div>
 
@@ -40,11 +40,11 @@ export default function BottomNav({ activeTab }: BottomNavProps) {
 function NavItem({ icon, label, active }: { icon: React.ReactNode; label: string; active: boolean }) {
   return (
     <button className="flex flex-col items-center gap-1 py-2 px-3 transition-all">
-      <div className={`transition-colors ${active ? 'text-yellow-500' : 'text-gray-400'}`}>
+      <div className={`transition-colors ${active ? 'text-vlt-primary' : 'text-muted-foreground'}`}>
         {icon}
       </div>
       <span className={`text-xs font-medium transition-colors ${
-        active ? 'text-yellow-500' : 'text-gray-500'
+        active ? 'text-vlt-primary' : 'text-muted-foreground'
       }`}>
         {label}
       </span>

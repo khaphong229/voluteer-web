@@ -1,10 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   darkMode: ["class"],
-  content: [
-    './app/**/*.{js,ts,jsx,tsx,mdx}',
-    './src/**/*.{js,ts,jsx,tsx}',
-  ],
+  content: ["./app/**/*.{js,ts,jsx,tsx,mdx}", "./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
     container: {
       center: true,
@@ -104,6 +101,16 @@ module.exports = {
           "border-hover": "#FBBF24",
           "border-focus": "#FBBF24",
         },
+      },
+      spacing: {
+        "vlt-1": "var(--space-1)",
+        "vlt-2": "var(--space-2)",
+        "vlt-3": "var(--space-3)",
+        "vlt-4": "var(--space-4)",
+        "vlt-6": "var(--space-6)",
+        "vlt-8": "var(--space-8)",
+        "vlt-12": "var(--space-12)",
+        "vlt-16": "var(--space-16)",
       },
       borderRadius: {
         lg: "var(--radius)",

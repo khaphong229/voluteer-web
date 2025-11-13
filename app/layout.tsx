@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import "@/styles/colors.css";
+import "@/styles/spacing.css";
 
 export const metadata: Metadata = {
   title: "Voluteer App",
