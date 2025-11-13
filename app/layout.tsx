@@ -1,19 +1,20 @@
-import type { Metadata } from 'next'
-import './globals.css'
+import type { Metadata } from "next";
+import "./globals.css";
+import "@/styles/colors.css";
 
 export const metadata: Metadata = {
-  title: 'Voluteer App',
-  description: 'Connect. Volunteer. Make a difference.',
-}
+  title: "Voluteer App",
+  description: "Connect. Volunteer. Make a difference.",
+};
 
 export default function RootLayout({
   children,
 }: {
-  children: React.ReactNode
+  children: React.ReactNode;
 }) {
   return (
     <html lang="en">
       <body>{children}</body>
     </html>
-  )
+  );
 }

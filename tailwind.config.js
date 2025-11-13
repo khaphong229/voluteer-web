@@ -15,6 +15,7 @@ module.exports = {
     },
     extend: {
       colors: {
+        // shadcn/ui colors
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
@@ -47,6 +48,61 @@ module.exports = {
         card: {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
+        },
+
+        // Voluteer colors
+        vlt: {
+          // Brand colors
+          primary: "#FBBF24",
+          "primary-dark": "#EAB308",
+          "primary-light": "#FDE68A",
+          secondary: "#2563EB",
+          "secondary-dark": "#1D4ED8",
+
+          // Functional colors
+          success: "#15803D",
+          "success-light": "#DCFCE7",
+          error: "#EF4444",
+          "error-light": "#FEE2E2",
+          "error-dark": "#B91C1C",
+          warning: "#F59E0B",
+          info: "#2563EB",
+
+          // Category colors
+          "category-environment-bg": "#DCFCE7",
+          "category-environment-text": "#15803D",
+          "category-community-bg": "#DBEAFE",
+          "category-community-text": "#1D4ED8",
+          "category-animals-bg": "#F3E8FF",
+          "category-animals-text": "#7E22CE",
+
+          // Grayscale
+          "gray-50": "#F9FAFB",
+          "gray-100": "#F3F4F6",
+          "gray-200": "#E5E7EB",
+          "gray-300": "#D1D5DB",
+          "gray-400": "#9CA3AF",
+          "gray-500": "#6B7280",
+          "gray-600": "#4B5563",
+          "gray-700": "#374151",
+          "gray-900": "#111827",
+          white: "#FFFFFF",
+
+          // Semantic colors
+          "text-primary": "#111827",
+          "text-secondary": "#4B5563",
+          "text-muted": "#6B7280",
+          "text-disabled": "#9CA3AF",
+          "text-inverse": "#FFFFFF",
+          "bg-primary": "#FFFFFF",
+          "bg-secondary": "#F9FAFB",
+          "bg-tertiary": "#F3F4F6",
+          "bg-hover": "#F9FAFB",
+          "bg-active": "#F3F4F6",
+          "border-default": "#E5E7EB",
+          "border-strong": "#D1D5DB",
+          "border-hover": "#FBBF24",
+          "border-focus": "#FBBF24",
         },
       },
       borderRadius: {
