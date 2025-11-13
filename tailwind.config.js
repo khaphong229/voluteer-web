@@ -112,6 +112,61 @@ module.exports = {
         "vlt-12": "var(--space-12)",
         "vlt-16": "var(--space-16)",
       },
+      fontSize: {
+        // Base scale
+        "vlt-xs": "var(--text-xs)",
+        "vlt-sm": "var(--text-sm)",
+        "vlt-base": "var(--text-base)",
+        "vlt-lg": "var(--text-lg)",
+        "vlt-xl": "var(--text-xl)",
+        "vlt-2xl": "var(--text-2xl)",
+        "vlt-3xl": "var(--text-3xl)",
+        "vlt-4xl": "var(--text-4xl)",
+        "vlt-5xl": "var(--text-5xl)",
+
+        // Semantic headings
+        "vlt-h1": "var(--heading-1-size)",
+        "vlt-h2": "var(--heading-2-size)",
+        "vlt-h3": "var(--heading-3-size)",
+        "vlt-h4": "var(--heading-4-size)",
+        "vlt-h5": "var(--heading-5-size)",
+        "vlt-h6": "var(--heading-6-size)",
+
+        // Semantic body
+        "vlt-body": "var(--body-size)",
+        "vlt-body-sm": "var(--body-sm-size)",
+        "vlt-body-lg": "var(--body-lg-size)",
+
+        // UI elements
+        "vlt-button": "var(--button-size)",
+        "vlt-caption": "var(--caption-size)",
+        "vlt-label": "var(--label-size)",
+        "vlt-overline": "var(--overline-size)",
+      },
+      fontWeight: {
+        "vlt-light": "var(--font-light)",
+        "vlt-normal": "var(--font-normal)",
+        "vlt-medium": "var(--font-medium)",
+        "vlt-semibold": "var(--font-semibold)",
+        "vlt-bold": "var(--font-bold)",
+        "vlt-extrabold": "var(--font-extrabold)",
+      },
+      lineHeight: {
+        "vlt-none": "var(--leading-none)",
+        "vlt-tight": "var(--leading-tight)",
+        "vlt-snug": "var(--leading-snug)",
+        "vlt-normal": "var(--leading-normal)",
+        "vlt-relaxed": "var(--leading-relaxed)",
+        "vlt-loose": "var(--leading-loose)",
+      },
+      letterSpacing: {
+        "vlt-tighter": "var(--tracking-tighter)",
+        "vlt-tight": "var(--tracking-tight)",
+        "vlt-normal": "var(--tracking-normal)",
+        "vlt-wide": "var(--tracking-wide)",
+        "vlt-wider": "var(--tracking-wider)",
+        "vlt-widest": "var(--tracking-widest)",
+      },
       borderRadius: {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",

@@ -1,0 +1,248 @@
+/* ============================================
+   TYPOGRAPHY SYSTEM
+   ============================================ */
+
+/* Font Families */
+:root {
+  --font-base: system-ui, -apple-system, 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  --font-heading: var(--font-base);
+  --font-mono: 'SF Mono', 'Monaco', 'Inconsolata', 'Fira Code', 'Consolas', monospace;
+}
+
+/* Font Sizes - Base Scale (8pt grid aligned) */
+:root {
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: 1.5rem;     /* 24px */
+  --text-3xl: 1.875rem;   /* 30px */
+  --text-4xl: 2.25rem;    /* 36px */
+  --text-5xl: 3rem;       /* 48px */
+}
+
+/* Font Weights */
+:root {
+  --font-light: 300;
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  --font-extrabold: 800;
+}
+
+/* Line Heights */
+:root {
+  --leading-none: 1;
+  --leading-tight: 1.25;
+  --leading-snug: 1.375;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+  --leading-loose: 2;
+}
+
+/* Letter Spacing */
+:root {
+  --tracking-tighter: -0.05em;
+  --tracking-tight: -0.025em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.025em;
+  --tracking-wider: 0.05em;
+  --tracking-widest: 0.1em;
+}
+
+/* Semantic Typography - Headings */
+:root {
+  --heading-1-size: var(--text-5xl);
+  --heading-1-weight: var(--font-bold);
+  --heading-1-line-height: var(--leading-tight);
+  --heading-1-letter-spacing: var(--tracking-tight);
+
+  --heading-2-size: var(--text-4xl);
+  --heading-2-weight: var(--font-bold);
+  --heading-2-line-height: var(--leading-tight);
+  --heading-2-letter-spacing: var(--tracking-tight);
+
+  --heading-3-size: var(--text-3xl);
+  --heading-3-weight: var(--font-semibold);
+  --heading-3-line-height: var(--leading-snug);
+  --heading-3-letter-spacing: var(--tracking-normal);
+
+  --heading-4-size: var(--text-2xl);
+  --heading-4-weight: var(--font-semibold);
+  --heading-4-line-height: var(--leading-snug);
+  --heading-4-letter-spacing: var(--tracking-normal);
+
+  --heading-5-size: var(--text-xl);
+  --heading-5-weight: var(--font-medium);
+  --heading-5-line-height: var(--leading-normal);
+  --heading-5-letter-spacing: var(--tracking-normal);
+
+  --heading-6-size: var(--text-lg);
+  --heading-6-weight: var(--font-medium);
+  --heading-6-line-height: var(--leading-normal);
+  --heading-6-letter-spacing: var(--tracking-normal);
+}
+
+/* Semantic Typography - Body */
+:root {
+  --body-size: var(--text-base);
+  --body-weight: var(--font-normal);
+  --body-line-height: var(--leading-relaxed);
+  --body-letter-spacing: var(--tracking-normal);
+
+  --body-sm-size: var(--text-sm);
+  --body-sm-weight: var(--font-normal);
+  --body-sm-line-height: var(--leading-normal);
+  --body-sm-letter-spacing: var(--tracking-normal);
+
+  --body-lg-size: var(--text-lg);
+  --body-lg-weight: var(--font-normal);
+  --body-lg-line-height: var(--leading-relaxed);
+  --body-lg-letter-spacing: var(--tracking-normal);
+}
+
+/* Semantic Typography - UI Elements */
+:root {
+  --button-size: var(--text-sm);
+  --button-weight: var(--font-semibold);
+  --button-line-height: var(--leading-none);
+  --button-letter-spacing: var(--tracking-wide);
+
+  --caption-size: var(--text-xs);
+  --caption-weight: var(--font-normal);
+  --caption-line-height: var(--leading-normal);
+  --caption-letter-spacing: var(--tracking-normal);
+
+  --label-size: var(--text-sm);
+  --label-weight: var(--font-medium);
+  --label-line-height: var(--leading-normal);
+  --label-letter-spacing: var(--tracking-normal);
+
+  --overline-size: var(--text-xs);
+  --overline-weight: var(--font-semibold);
+  --overline-line-height: var(--leading-normal);
+  --overline-letter-spacing: var(--tracking-widest);
+  --overline-transform: uppercase;
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+/* Heading Classes */
+.vlt-h1 {
+  font-size: var(--heading-1-size);
+  font-weight: var(--heading-1-weight);
+  line-height: var(--heading-1-line-height);
+  letter-spacing: var(--heading-1-letter-spacing);
+}
+
+.vlt-h2 {
+  font-size: var(--heading-2-size);
+  font-weight: var(--heading-2-weight);
+  line-height: var(--heading-2-line-height);
+  letter-spacing: var(--heading-2-letter-spacing);
+}
+
+.vlt-h3 {
+  font-size: var(--heading-3-size);
+  font-weight: var(--heading-3-weight);
+  line-height: var(--heading-3-line-height);
+  letter-spacing: var(--heading-3-letter-spacing);
+}
+
+.vlt-h4 {
+  font-size: var(--heading-4-size);
+  font-weight: var(--heading-4-weight);
+  line-height: var(--heading-4-line-height);
+  letter-spacing: var(--heading-4-letter-spacing);
+}
+
+.vlt-h5 {
+  font-size: var(--heading-5-size);
+  font-weight: var(--heading-5-weight);
+  line-height: var(--heading-5-line-height);
+  letter-spacing: var(--heading-5-letter-spacing);
+}
+
+.vlt-h6 {
+  font-size: var(--heading-6-size);
+  font-weight: var(--heading-6-weight);
+  line-height: var(--heading-6-line-height);
+  letter-spacing: var(--heading-6-letter-spacing);
+}
+
+/* Body Text Classes */
+.vlt-body {
+  font-size: var(--body-size);
+  font-weight: var(--body-weight);
+  line-height: var(--body-line-height);
+  letter-spacing: var(--body-letter-spacing);
+}
+
+.vlt-body-sm {
+  font-size: var(--body-sm-size);
+  font-weight: var(--body-sm-weight);
+  line-height: var(--body-sm-line-height);
+  letter-spacing: var(--body-sm-letter-spacing);
+}
+
+.vlt-body-lg {
+  font-size: var(--body-lg-size);
+  font-weight: var(--body-lg-weight);
+  line-height: var(--body-lg-line-height);
+  letter-spacing: var(--body-lg-letter-spacing);
+}
+
+/* UI Element Classes */
+.vlt-button-text {
+  font-size: var(--button-size);
+  font-weight: var(--button-weight);
+  line-height: var(--button-line-height);
+  letter-spacing: var(--button-letter-spacing);
+}
+
+.vlt-caption {
+  font-size: var(--caption-size);
+  font-weight: var(--caption-weight);
+  line-height: var(--caption-line-height);
+  letter-spacing: var(--caption-letter-spacing);
+}
+
+.vlt-label {
+  font-size: var(--label-size);
+  font-weight: var(--label-weight);
+  line-height: var(--label-line-height);
+  letter-spacing: var(--label-letter-spacing);
+}
+
+.vlt-overline {
+  font-size: var(--overline-size);
+  font-weight: var(--overline-weight);
+  line-height: var(--overline-line-height);
+  letter-spacing: var(--overline-letter-spacing);
+  text-transform: var(--overline-transform);
+}
+
+/* Text Truncation Utilities */
+.vlt-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.vlt-line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.vlt-line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
