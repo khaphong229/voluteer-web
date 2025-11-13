@@ -1,3 +1,5 @@
+'use client'
+
 import { Search, SlidersHorizontal, MapPin, Calendar, Users, Heart, Flame } from 'lucide-react';
 import { useState } from 'react';
 import BottomNav from './BottomNav';
